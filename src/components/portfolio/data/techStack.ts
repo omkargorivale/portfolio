@@ -1,0 +1,16 @@
+export const MARQUEE: string[] = [
+  "React.js",
+  "Next.js",
+  "Angular",
+  "TypeScript",
+  "Node.js",
+  "NestJS",
+  "Ionic",
+  "Electron",
+  "Tailwind",
+  "Socket.IO",
+  "MySQL",
+  "SQLite",
+  "Jest",
+  "Figma",
+];
